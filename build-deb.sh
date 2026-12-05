@@ -73,6 +73,17 @@ if [ -d /usr/lib/nectarlink/lib ]; then
     export QT_PLUGIN_PATH="/usr/lib/nectarlink/plugins${QT_PLUGIN_PATH:+:${QT_PLUGIN_PATH}}"
     export QML2_IMPORT_PATH="/usr/lib/nectarlink/qml${QML2_IMPORT_PATH:+:${QML2_IMPORT_PATH}}"
 fi
+# On X11 without a usable GL driver (no GPU, or a broken GLX), Qt still tries
+# to build a GL context for the QQuickWindow before falling back. When that
+# fails the window is created but never mapped: it sits at 1x1 as IsUnMapped,
+# so the app runs with no visible window. Turning off the XCB GL integration
+# makes Qt Quick go straight to its software path and show the window.
+case "${XDG_SESSION_TYPE:-}" in
+    x11|"")
+        : "${QT_XCB_GL_INTEGRATION:=none}"
+        export QT_XCB_GL_INTEGRATION
+        ;;
+esac
 exec /usr/lib/nectarlink/nectarlink-desktop "$@"
 EOF
 chmod 0755 "${PKG_ROOT}/usr/bin/nectarlink-desktop"
