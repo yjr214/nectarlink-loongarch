@@ -1,0 +1,11 @@
+--- /tmp/mp_current.txt	2026-12-05 13:46:50.525028667 +0800
++++ desktop/app/qml/pages/MessagesPage.qml	2026-12-02 22:27:57.143501392 +0800
+@@ -1139,7 +1139,7 @@
+             }
+             // Near the top, by scrolling or because the messages loaded don't fill the
+             // view (some of them were deleted here).
+-            function loadOlderIfNeeded(short) {
++            function loadOlderIfNeeded(shortMode) {
+                 if (!Messages.more || Messages.loadingOlder || count === 0)
+                     return
+                 if (!shortMode && contentY - originY > 240)

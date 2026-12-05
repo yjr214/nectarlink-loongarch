@@ -1,0 +1,48 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+pragma Singleton
+import QtQuick
+
+// Stands in for the Rust Preferences in QML tests: Bloom, light.
+QtObject {
+    property string theme: "bloom"
+    property string colorMode: "light"
+    property bool amoled: false
+    property bool enterSends: false
+    property bool markReadOnPhone: false
+    property bool showChatAppsInMessages: true
+    property bool starPromptDone: false
+    property bool starPromptUpdated: false
+    property int starPromptMinutes: 0
+    property bool communityPromptDone: false
+    property bool communityPromptDue: false
+    property int communityPromptCount: 0
+    property bool quietWhenLocked: false
+    property int uiScale: 100
+    property bool combMotion: false
+    property string seed: ""
+    property string commandPaletteHotkey: ""
+    property bool streamPcAudioToPhone: false
+    property string mediaTime: "remaining"
+    property bool nectarIsland: true
+    property bool nectarIslandCalls: true
+    property bool nectarIslandMedia: true
+    property string nectarIslandPosition: "center"
+    property string nectarIslandLook: "dark"
+    property bool nectarIslandPcMedia: false
+    property bool nectarIslandNotifications: true
+    property bool nectarIslandTransfers: true
+    property string trayLeftClick: "open"
+    property string trayMiddleClick: "none"
+    property string trayWheel: "none"
+    property string trayHover: "off"
+    property string newSettings: "[]"
+    property bool hideFromScreenCapture: false
+    property bool hideFromScreenCaptureSupported: false
+    property bool clearPhotoThumbnailsOnDisconnect: false
+    property bool rightClickLongPress: false
+    property bool hideMirrorToolbar: false
+    property bool mirrorToolbarBottom: false
+    property bool mirrorToolbarLeft: false
+    property bool mirrorToolbarOutside: false
+    property string mirrorToolbarLayout: "top"
+}

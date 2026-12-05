@@ -1,0 +1,3 @@
+07471633c59af9ab635879b67e3b9f33a96c9fe92df24dbf69b3524d5ac9b28a  nectarlink_0.1.6_loong64.deb
+8368dd1c836d6dee5fec890d15f8ca0818437003bcb5e07e22d408545b2b80f7  nectarlink-cli-0.1.6-loong64
+2cbde51b7cc1e38b1000ace46c01d32b6ae90d3e070fd7e5995ed64f148f973b  nectarlink-agent-0.1.6-loong64

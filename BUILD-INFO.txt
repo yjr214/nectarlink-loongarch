@@ -1,0 +1,21 @@
+构建信息 (build-info)
+=====================
+打包者     : yjr214
+构建时间   : 2026-12-05 14:14:39 CST
+主机       : loongarch64 / Loongnix GNU/Linux 25 (loongnix)
+内核       : 6.6.52-loong64
+CPU        : Loongson-3A5000M (见 /proc/cpuinfo)  核数: 4
+Rust       : 1.100.0 (官方 loongarch64 构建)
+Qt         : 6.8.2
+gcc        : gcc (Loongnix 14.2.0-19.lnd.1+b1) 14.2.0
+cmake      : cmake version 3.31.6
+ninja      : 1.12.1
+
+源码基线   : thtbee/nectarlink main 快照 (2025-12-02), 非 tag
+源码改动   : 0001-qml-reserved-word-short.patch (2 行)
+
+产物
+----
+nectarlink_0.1.6_loong64.deb         桌面端 + agent, 系统 Qt6 依赖
+nectarlink-cli-0.1.6-loong64         命令行客户端
+nectarlink-agent-0.1.6-loong64       AI/自动化桥接 (MCP)
